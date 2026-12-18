@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @Emmanuel-Ayinbuo
-- 👀 I’m interested in ... Blockchain,web3 development,application development
-- 🌱 I’m currently learning ... web3 development
+- 👋 Hi, I’m @Emmanuel
+- 👀 I’m interested in ... Blockchain,web3 development,application and software development
+- 🌱 I’m currently learning ... web3 development and other Programming languages.
 - 💞️ I’m looking to collaborate on ... any project
 - 📫 How to reach me ... ayinofficiall@gmail.com,
 
